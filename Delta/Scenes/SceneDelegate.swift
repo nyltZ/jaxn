@@ -209,7 +209,7 @@ private extension SceneDelegate
                 {
                     _ = DropboxService.shared.handleDropboxURL(url)
                 }
-                else if url.scheme?.lowercased() == "delta"
+                else if url.scheme?.lowercased() == "jaxn"
                 {
                     if url.absoluteString.lowercased().contains("patreon")
                     {

@@ -47,7 +47,7 @@ enum LibraryExport
             return false
         }
         
-        let incomingScheme = url.scheme ?? "delta"
+        let incomingScheme = url.scheme ?? "jaxn"
         
         Task {
             await self.exportLibrary(toCallerScheme: callerScheme, incomingScheme: incomingScheme)

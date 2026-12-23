@@ -33,3 +33,6 @@ xcuserdata
 
 ## Project-Specific
 Delta.playground
+
+TidalHeX/**/bin/
+TidalHeX/**/obj/

@@ -76,6 +76,8 @@ extension AltAppIconsViewController
         case patrons
         case patronsButtonPack
         
+        static let allCases: [Section] = [.glass, .modern, .classic]
+        
         var localizedName: String {
             switch self
             {

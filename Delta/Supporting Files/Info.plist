@@ -6,6 +6,8 @@
 	<string>00008110-000A68390A82801E</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>jaxn</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -169,10 +171,10 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>Delta</string>
+			<string>jaxn</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>delta</string>
+				<string>jaxn</string>
 			</array>
 		</dict>
 	</array>
@@ -210,16 +212,16 @@
 		<string>_altserver._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Delta uses the local network to communicate with AltServer, enable JIT, and connect to Epilogue Operator devices.</string>
+	<string>jaxn uses the local network to communicate with AltServer, enable JIT, and connect to Epilogue Operator devices.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Delta uses your microphone to emulate the Nintendo DS microphone.</string>
+	<string>jaxn uses your microphone to emulate the Nintendo DS microphone.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Please allow Delta to save screenshots to your Photo Library.</string>
+	<string>Please allow jaxn to save screenshots to your Photo Library.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Press “OK” to allow Delta to use images from your Photo Library as game artwork.</string>
+	<string>Press “OK” to allow jaxn to use images from your Photo Library as game artwork.</string>
 	<key>NSUserActivityTypes</key>
 	<array>
-		<string>com.rileytestut.Delta.PlayGame</string>
+		<string>com.vyumor.jaxn.PlayGame</string>
 	</array>
 	<key>OSLogPreferences</key>
 	<dict>

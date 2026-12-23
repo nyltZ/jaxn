@@ -17,14 +17,6 @@ struct FeatureDetailView<Feature: EnabledFeature>: View
     
     var body: some View {
         Form {
-            if !PurchaseManager.shared.isExperimentalFeaturesAvailable
-            {
-                Section {
-                } header: {
-                    BecomePatronButton()
-                }
-            }
-            
             Section {
                 Toggle(isOn: $feature.isEnabled.animation()) {
                     Text(feature.name)

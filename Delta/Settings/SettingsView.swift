@@ -34,7 +34,6 @@ struct SettingsView: View
     var body: some View {
         NavigationStack {
             Form {
-                PatreonSection()
                 ControlsSection()
                 EmulationSection()
                 OnlineMultiplayerSection()
@@ -220,7 +219,7 @@ struct OnlineMultiplayerView: View
             } footer: {
                 if preferredWFCServer == nil
                 {
-                    Text("Choose the 3rd-party Nintendo WFC server Delta should use for online play in Nintendo DS games.")
+                    Text("Choose the 3rd-party Nintendo WFC server jaxn should use for online play in Nintendo DS games.")
                 }
             }
         }
@@ -271,7 +270,7 @@ private struct ServicesSection: View
                 SyncingServicesViewController.ViewRepresentable()
                     .ignoresSafeArea()
             } label: {
-                SettingsRow(label: Text("Delta Sync"), systemImage: "arrow.triangle.2.circlepath", color: .indigo) {
+                SettingsRow(label: Text("jaxn Sync"), systemImage: "arrow.triangle.2.circlepath", color: .indigo) {
                     if let name = syncingServiceName {
                         Text(name).foregroundStyle(.secondary)
                     }
@@ -337,42 +336,6 @@ private struct ServicesSection: View
     }
 }
 
-// MARK: - Patreon
-
-private struct PatreonSection: View
-{
-    var body: some View {
-        #if BETA
-        return EmptyView()
-        #else
-        Section {
-            NavigationLink {
-                if PurchaseManager.shared.isActivePatron
-                {
-                    ManageDonationView()
-                }
-                else
-                {
-                    SupportDeltaView()
-                }
-            } label: {
-                SettingsRow(
-                    label: Text(PurchaseManager.shared.isActivePatron
-                        ? "Manage Donation" : "Become a Patron"),
-                    systemImage: "heart",
-                    color: .accentColor
-                )
-            }
-        } footer: {
-            if !PurchaseManager.shared.isActivePatron
-            {
-                Text("Get early access to new features and unlock exclusive app icons.")
-            }
-        }
-        #endif
-    }
-}
-
 // MARK: - App Icon
 
 private struct DisplaySection: View
@@ -411,9 +374,7 @@ private struct MiscellaneousSection: View
             NavigationLink {
                 ExperimentalFeaturesView()
             } label: {
-                SettingsRow(label: Text("Experimental"), systemImage: "flask", color: .gray) {
-                    SettingsBadge(text: "Patrons")
-                }
+                SettingsRow(label: Text("Experimental"), systemImage: "flask", color: .gray)
             }
         }
     }

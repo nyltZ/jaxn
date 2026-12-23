@@ -750,7 +750,7 @@ extension GameViewController
             self.pausingGameController = gameController
             
             let pauseViewController = segue.destination as! PauseViewController
-            pauseViewController.pauseText = (self.game as? Game)?.name ?? NSLocalizedString("Delta", comment: "")
+            pauseViewController.pauseText = (self.game as? Game)?.name ?? NSLocalizedString("jaxn", comment: "")
             pauseViewController.emulatorCore = self.emulatorCore
             pauseViewController.saveStatesViewControllerDelegate = self
             pauseViewController.isHardcoreModeActive = self.isHardcoreModeActive
@@ -774,6 +774,13 @@ extension GameViewController
             }
             pauseViewController.screenshotItem?.action = { [unowned self] item in
                 self.performScreenshotAction()
+            }
+            
+            pauseViewController.tidalItem?.action = { [weak self, weak pauseViewController] item in
+                item.isSelected = false
+                
+                guard let self, let pauseViewController else { return }
+                self.showTidalHeX(from: pauseViewController)
             }
             
             pauseViewController.sustainButtonsItem?.isSelected = gameController.sustainedInputs.count > 0
@@ -826,6 +833,7 @@ extension GameViewController
                 pauseViewController.loadStateItem = nil
                 pauseViewController.cheatCodesItem = nil
                 pauseViewController.fastForwardItem = nil
+                pauseViewController.tidalItem = nil
             }
             
             if self.isEventActive
@@ -833,6 +841,7 @@ extension GameViewController
                 pauseViewController.saveStateItem = nil
                 pauseViewController.loadStateItem = nil
                 pauseViewController.cheatCodesItem = nil
+                pauseViewController.tidalItem = nil
                 
                 let image = UIImage(systemName: "xmark.circle", withConfiguration: UIImage.SymbolConfiguration(pointSize: 35))?.withRenderingMode(.alwaysTemplate)
                 pauseViewController.eventsItem?.text = String(localized: "Stop DLC")
@@ -858,6 +867,7 @@ extension GameViewController
                 
                 pauseViewController.loadStateItem?.isEnabled = false
                 pauseViewController.cheatCodesItem?.isEnabled = false
+                pauseViewController.tidalItem?.isEnabled = false
             }
             
             self.pauseViewController = pauseViewController
@@ -3427,5 +3437,76 @@ private extension UserDefaults
         case .portrait: self.gameScreenOffsetPortrait = offset
         case .landscape: self.gameScreenOffsetLandscape = offset
         }
+    }
+}
+
+//MARK: - TidalHeX -
+private extension GameViewController
+{
+    func showTidalHeX(from pauseViewController: PauseViewController)
+    {
+        guard let game = self.game as? Game, let emulatorCore = self.emulatorCore else { return }
+        
+        emulatorCore.save()
+        
+        let message = NSLocalizedString("TidalHeX edits your last in-game save. Saving your changes restarts the game, so save in-game first.", comment: "")
+        let alertController = UIAlertController(title: "TidalHeX", message: message, preferredStyle: .alert)
+        
+        alertController.addAction(UIAlertAction(title: NSLocalizedString("Open", comment: ""), style: .default) { [weak self, weak pauseViewController] _ in
+            guard let self, let pauseViewController else { return }
+            
+            let tidalViewController = TidalHeXViewController(saveURL: game.gameSaveURL)
+            tidalViewController.saveHandler = { [weak self] data in
+                try self?.replaceGameSave(for: game, with: data)
+            }
+            tidalViewController.closeHandler = { [weak pauseViewController] didSave in
+                pauseViewController?.dismiss(animated: true) {
+                    guard didSave else { return }
+                    pauseViewController?.dismiss()
+                }
+            }
+            pauseViewController.present(tidalViewController, animated: true)
+        })
+        
+        if let backupURL = try? TidalHeXViewController.backupURL(for: game), let backup = try? Data(contentsOf: backupURL)
+        {
+            alertController.addAction(UIAlertAction(title: NSLocalizedString("Undo Last Edit", comment: ""), style: .destructive) { [weak self, weak pauseViewController] _ in
+                do
+                {
+                    try self?.replaceGameSave(for: game, with: backup)
+                    pauseViewController?.dismiss()
+                }
+                catch
+                {
+                    let errorAlertController = UIAlertController(title: NSLocalizedString("Unable to Undo Edit", comment: ""), error: error)
+                    pauseViewController?.present(errorAlertController, animated: true)
+                }
+            })
+        }
+        
+        alertController.addAction(UIAlertAction(title: NSLocalizedString("Cancel", comment: ""), style: .cancel))
+        pauseViewController.present(alertController, animated: true)
+    }
+    
+    func replaceGameSave(for game: Game, with data: Data) throws
+    {
+        guard let emulatorCore = self.emulatorCore else { throw CocoaError(.fileWriteUnknown) }
+        
+        let saveURL = game.gameSaveURL
+        let backupURL = try TidalHeXViewController.backupURL(for: game)
+        
+        // Stopping flushes the old save to disk, so it must happen before writing the new one.
+        emulatorCore.stop()
+        
+        defer {
+            emulatorCore.start()
+            emulatorCore.pause()
+        }
+        
+        try Data(contentsOf: saveURL).write(to: backupURL, options: .atomic)
+        try data.write(to: saveURL, options: .atomic)
+        
+        // The paused state still contains the old save.
+        self.pausedSaveState = nil
     }
 }

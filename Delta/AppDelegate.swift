@@ -16,8 +16,8 @@ import ShowTouches
 
 private extension CFNotificationName
 {
-    static let altstoreRequestAppState: CFNotificationName = CFNotificationName("com.altstore.RequestAppState.com.rileytestut.Delta" as CFString)
-    static let altstoreAppIsRunning: CFNotificationName = CFNotificationName("com.altstore.AppState.Running.com.rileytestut.Delta" as CFString)
+    static let altstoreRequestAppState: CFNotificationName = CFNotificationName("com.altstore.RequestAppState.com.vyumor.jaxn" as CFString)
+    static let altstoreAppIsRunning: CFNotificationName = CFNotificationName("com.altstore.AppState.Running.com.vyumor.jaxn" as CFString)
 }
 
 private let ReceivedApplicationState: @convention(c) (CFNotificationCenter?, UnsafeMutableRawPointer?, CFNotificationName?, UnsafeRawPointer?, CFDictionary?) -> Void =
@@ -211,7 +211,7 @@ extension AppDelegate
         {
             return DropboxService.shared.handleDropboxURL(url)
         }
-        else if url.scheme?.lowercased() == "delta"
+        else if url.scheme?.lowercased() == "jaxn"
         {
             if LibraryExport.handle(url) { return true }
             return self.deepLinkController.handle(.url(url))

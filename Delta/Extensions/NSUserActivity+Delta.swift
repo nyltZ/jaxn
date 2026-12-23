@@ -10,7 +10,7 @@ import Foundation
 
 extension NSUserActivity
 {
-    static let playGameActivityType = "com.rileytestut.Delta.PlayGame"
+    static let playGameActivityType = "com.vyumor.jaxn.PlayGame"
     
     static let gameIDKey = "gameID"
     static let systemIDKey = "systemID"

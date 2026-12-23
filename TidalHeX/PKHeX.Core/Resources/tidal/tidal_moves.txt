@@ -1,0 +1,876 @@
+0	-
+1	Pound
+2	Karate Chop
+3	DoubleSlap
+4	Comet Punch
+5	Mega Punch
+6	Pay Day
+7	Fire Punch
+8	Ice Punch
+9	ThunderPunch
+10	Scratch
+11	ViceGrip
+12	Guillotine
+13	Razor Wind
+14	Swords Dance
+15	Cut
+16	Gust
+17	Wing Attack
+18	Whirlwind
+19	Fly
+20	Bind
+21	Slam
+22	Vine Whip
+23	Stomp
+24	Double Kick
+25	Mega Kick
+26	Jump Kick
+27	Rolling Kick
+28	Sand-Attack
+29	Headbutt
+30	Horn Attack
+31	Fury Attack
+32	Horn Drill
+33	Tackle
+34	Body Slam
+35	Wrap
+36	Take Down
+37	Thrash
+38	Double-Edge
+39	Tail Whip
+40	Poison Sting
+41	Twineedle
+42	Pin Missile
+43	Leer
+44	Bite
+45	Growl
+46	Roar
+47	Sing
+48	Supersonic
+49	SonicBoom
+50	Disable
+51	Acid
+52	Ember
+53	Flamethrower
+54	Mist
+55	Water Gun
+56	Hydro Pump
+57	Surf
+58	Ice Beam
+59	Blizzard
+60	Psybeam
+61	BubbleBeam
+62	Aurora Beam
+63	Hyper Beam
+64	Peck
+65	Drill Peck
+66	Submission
+67	Low Kick
+68	Counter
+69	Seismic Toss
+70	Strength
+71	Absorb
+72	Mega Drain
+73	Leech Seed
+74	Growth
+75	Razor Leaf
+76	SolarBeam
+77	PoisonPowder
+78	Stun Spore
+79	Sleep Powder
+80	Petal Dance
+81	String Shot
+82	Dragon Rage
+83	Fire Spin
+84	ThunderShock
+85	Thunderbolt
+86	Thunder Wave
+87	Thunder
+88	Rock Throw
+89	Earthquake
+90	Fissure
+91	Dig
+92	Toxic
+93	Confusion
+94	Psychic
+95	Hypnosis
+96	Meditate
+97	Agility
+98	Quick Attack
+99	Rage
+100	Teleport
+101	Night Shade
+102	Mimic
+103	Screech
+104	Double Team
+105	Recover
+106	Harden
+107	Minimize
+108	SmokeScreen
+109	Confuse Ray
+110	Withdraw
+111	Defense Curl
+112	Barrier
+113	Light Screen
+114	Haze
+115	Reflect
+116	Focus Energy
+117	Bide
+118	Metronome
+119	Mirror Move
+120	Selfdestruct
+121	Egg Bomb
+122	Lick
+123	Smog
+124	Sludge
+125	Bone Club
+126	Fire Blast
+127	Waterfall
+128	Clamp
+129	Swift
+130	Skull Bash
+131	Spike Cannon
+132	Constrict
+133	Amnesia
+134	Kinesis
+135	Softboiled
+136	Hi Jump Kick
+137	Glare
+138	Dream Eater
+139	Poison Gas
+140	Barrage
+141	Leech Life
+142	Lovely Kiss
+143	Sky Attack
+144	Transform
+145	Bubble
+146	Dizzy Punch
+147	Spore
+148	Flash
+149	Psywave
+150	Splash
+151	Acid Armor
+152	Crabhammer
+153	Explosion
+154	Fury Swipes
+155	Bonemerang
+156	Rest
+157	Rock Slide
+158	Hyper Fang
+159	Sharpen
+160	Conversion
+161	Tri Attack
+162	Super Fang
+163	Slash
+164	Substitute
+165	Struggle
+166	Sketch
+167	Triple Kick
+168	Thief
+169	Spider Web
+170	Mind Reader
+171	Nightmare
+172	Flame Wheel
+173	Snore
+174	Curse
+175	Flail
+176	Conversion 2
+177	Aeroblast
+178	Cotton Spore
+179	Reversal
+180	Spite
+181	Powder Snow
+182	Protect
+183	Mach Punch
+184	Scary Face
+185	Faint Attack
+186	Sweet Kiss
+187	Belly Drum
+188	Sludge Bomb
+189	Mud-Slap
+190	Octazooka
+191	Spikes
+192	Zap Cannon
+193	Foresight
+194	Destiny Bond
+195	Perish Song
+196	Icy Wind
+197	Detect
+198	Bone Rush
+199	Lock-On
+200	Outrage
+201	Sandstorm
+202	Giga Drain
+203	Endure
+204	Charm
+205	Rollout
+206	False Swipe
+207	Swagger
+208	Milk Drink
+209	Spark
+210	Fury Cutter
+211	Steel Wing
+212	Mean Look
+213	Attract
+214	Sleep Talk
+215	Heal Bell
+216	Return
+217	Present
+218	Frustration
+219	Safeguard
+220	Pain Split
+221	Sacred Fire
+222	Magnitude
+223	DynamicPunch
+224	Megahorn
+225	DragonBreath
+226	Baton Pass
+227	Encore
+228	Pursuit
+229	Rapid Spin
+230	Sweet Scent
+231	Iron Tail
+232	Metal Claw
+233	Vital Throw
+234	Morning Sun
+235	Synthesis
+236	Moonlight
+237	Hidden Power
+238	Cross Chop
+239	Twister
+240	Rain Dance
+241	Sunny Day
+242	Crunch
+243	Mirror Coat
+244	Psych Up
+245	ExtremeSpeed
+246	AncientPower
+247	Shadow Ball
+248	Future Sight
+249	Rock Smash
+250	Whirlpool
+251	Beat Up
+252	Fake Out
+253	Uproar
+254	Stockpile
+255	Spit Up
+256	Swallow
+257	Heat Wave
+258	Hail
+259	Torment
+260	Flatter
+261	Will-O-Wisp
+262	Memento
+263	Facade
+264	Focus Punch
+265	SmellingSalt
+266	Follow Me
+267	Nature Power
+268	Charge
+269	Taunt
+270	Helping Hand
+271	Trick
+272	Role Play
+273	Wish
+274	Assist
+275	Ingrain
+276	Superpower
+277	Magic Coat
+278	Recycle
+279	Revenge
+280	Brick Break
+281	Yawn
+282	Knock Off
+283	Endeavor
+284	Eruption
+285	Skill Swap
+286	Imprison
+287	Refresh
+288	Grudge
+289	Snatch
+290	Secret Power
+291	Dive
+292	Arm Thrust
+293	Camouflage
+294	Tail Glow
+295	Luster Purge
+296	Mist Ball
+297	FeatherDance
+298	Teeter Dance
+299	Blaze Kick
+300	Mud Sport
+301	Ice Ball
+302	Needle Arm
+303	Slack Off
+304	Hyper Voice
+305	Poison Fang
+306	Crush Claw
+307	Blast Burn
+308	Hydro Cannon
+309	Meteor Mash
+310	Astonish
+311	Weather Ball
+312	Aromatherapy
+313	Fake Tears
+314	Air Cutter
+315	Overheat
+316	Odor Sleuth
+317	Rock Tomb
+318	Silver Wind
+319	Metal Sound
+320	GrassWhistle
+321	Tickle
+322	Cosmic Power
+323	Water Spout
+324	Signal Beam
+325	Shadow Punch
+326	Extrasensory
+327	Sky Uppercut
+328	Sand Tomb
+329	Sheer Cold
+330	Muddy Water
+331	Bullet Seed
+332	Aerial Ace
+333	Icicle Spear
+334	Iron Defense
+335	Block
+336	Howl
+337	Dragon Claw
+338	Frenzy Plant
+339	Bulk Up
+340	Bounce
+341	Mud Shot
+342	Poison Tail
+343	Covet
+344	Volt Tackle
+345	Magical Leaf
+346	Water Sport
+347	Calm Mind
+348	Leaf Blade
+349	Dragon Dance
+350	Rock Blast
+351	Shock Wave
+352	Water Pulse
+353	Doom Desire
+354	Psycho Boost
+355	Roost
+356	Gravity
+357	Miracle Eye
+358	Wake-Up Slap
+359	Hammer Arm
+360	Gyro Ball
+361	Healing Wish
+362	Brine
+363	Natural Gift
+364	Feint
+365	Pluck
+366	Tailwind
+367	Acupressure
+368	Metal Burst
+369	U-turn
+370	Close Combat
+371	Payback
+372	Assurance
+373	Embargo
+374	Fling
+375	Psycho Shift
+376	Trump Card
+377	Heal Block
+378	Wring Out
+379	Power Trick
+380	Gastro Acid
+381	Lucky Chant
+382	Me First
+383	Copycat
+384	Power Swap
+385	Guard Swap
+386	Punishment
+387	Last Resort
+388	Worry Seed
+389	Sucker Punch
+390	Toxic Spikes
+391	Heart Swap
+392	Aqua Ring
+393	Magnet Rise
+394	Flare Blitz
+395	Force Palm
+396	Aura Sphere
+397	Rock Polish
+398	Poison Jab
+399	Dark Pulse
+400	Night Slash
+401	Aqua Tail
+402	Seed Bomb
+403	Air Slash
+404	X-Scissor
+405	Bug Buzz
+406	Dragon Pulse
+407	Dragon Rush
+408	Power Gem
+409	Drain Punch
+410	Vacuum Wave
+411	Focus Blast
+412	Energy Ball
+413	Brave Bird
+414	Earth Power
+415	Switcheroo
+416	Giga Impact
+417	Nasty Plot
+418	Bullet Punch
+419	Avalanche
+420	Ice Shard
+421	Shadow Claw
+422	Thunder Fang
+423	Ice Fang
+424	Fire Fang
+425	Shadow Sneak
+426	Mud Bomb
+427	Psycho Cut
+428	Zen Headbutt
+429	Mirror Shot
+430	Flash Cannon
+431	Rock Climb
+432	Defog
+433	Trick Room
+434	Draco Meteor
+435	Discharge
+436	Lava Plume
+437	Leaf Storm
+438	Power Whip
+439	Rock Wrecker
+440	Cross Poison
+441	Gunk Shot
+442	Iron Head
+443	Magnet Bomb
+444	Stone Edge
+445	Captivate
+446	Stealth Rock
+447	Grass Knot
+448	Chatter
+449	Judgment
+450	Bug Bite
+451	Charge Beam
+452	Wood Hammer
+453	Aqua Jet
+454	Attack Order
+455	Defend Order
+456	Heal Order
+457	Head Smash
+458	Double Hit
+459	Roar of Time
+460	Spacial Rend
+461	Lunar Dance
+462	Crush Grip
+463	Magma Storm
+464	Dark Void
+465	Seed Flare
+466	Ominous Wind
+467	Shadow Force
+468	-
+469	-
+470	-
+471	Hone Claws
+472	Wide Guard
+473	Guard Split
+474	Power Split
+475	Wonder Room
+476	Psyshock
+477	Venoshock
+478	Autotomize
+479	Rage Powder
+480	Telekinesis
+481	Magic Room
+482	Smack Down
+483	Storm Throw
+484	Flame Burst
+485	Sludge Wave
+486	Quiver Dance
+487	Heavy Slam
+488	Synchronoise
+489	Electro Ball
+490	Soak
+491	Flame Charge
+492	Coil
+493	Low Sweep
+494	Acid Spray
+495	Foul Play
+496	Simple Beam
+497	Entrainment
+498	After You
+499	Round
+500	Echoed Voice
+501	Chip Away
+502	Clear Smog
+503	Stored Power
+504	Quick Guard
+505	Ally Switch
+506	Scald
+507	Shell Smash
+508	Heal Pulse
+509	Hex
+510	Sky Drop
+511	Shift Gear
+512	Circle Throw
+513	Incinerate
+514	Quash
+515	Acrobatics
+516	Reflect Type
+517	Retaliate
+518	Final Gambit
+519	Bestow
+520	Inferno
+521	Water Pledge
+522	Fire Pledge
+523	Grass Pledge
+524	Volt Switch
+525	Struggle Bug
+526	Bulldoze
+527	Frost Breath
+528	Dragon Tail
+529	Work Up
+530	Electroweb
+531	Wild Charge
+532	Drill Run
+533	Dual Chop
+534	Heart Stamp
+535	Horn Leech
+536	Sacred Sword
+537	Razor Shell
+538	Heat Crash
+539	Leaf Tornado
+540	Steamroller
+541	Cotton Guard
+542	Night Daze
+543	Psystrike
+544	Tail Slap
+545	Hurricane
+546	Head Charge
+547	Gear Grind
+548	Searing Shot
+549	Techno Blast
+550	Relic Song
+551	Secret Sword
+552	Glaciate
+553	Bolt Strike
+554	Blue Flare
+555	Fiery Dance
+556	Freeze Shock
+557	Ice Burn
+558	Snarl
+559	Icicle Crash
+560	V-create
+561	Fusion Flare
+562	Fusion Bolt
+563	Petal Blizzard
+564	Disarming Voice
+565	Play Rough
+566	Fairy Wind
+567	Moonblast
+568	Boomburst
+569	Play Nice
+570	Water Shuriken
+571	Mystical Fire
+572	Dazzling Gleam
+573	Baby-Doll Eyes
+574	Nuzzle
+575	Hold Back
+576	Infestation
+577	Power-Up Punch
+578	Land’s Wrath
+579	Origin Pulse
+580	PrecipiceBlades
+581	Dragon Ascent
+582	Phantom Force
+583	Parabolic Charge
+584	Draining Kiss
+585	Confide
+586	Steam Eruption
+587	Hyperspace Hole
+588	Eerie Impulse
+589	Celebrate
+590	Hold Hands
+591	Oblivion Wing
+592	Light of Ruin
+593	Freeze-Dry
+594	Diamond Storm
+595	Thousand Waves
+596	Noble Roar
+597	Topsy-Turvy
+598	Flying Press
+599	Fell Stinger
+600	Aromatic Mist
+601	Thousand Arrows
+602	Fairy Lock
+603	Happy Hour
+604	Hyperspace Fury
+605	Ion Deluge
+606	Venom Drench
+607	Electrify
+608	Geomancy
+609	Belch
+610	Mat Block
+611	Crafty Shield
+612	King’s Shield
+613	Spiky Shield
+614	Parting Shot
+615	Sticky Web
+616	Grassy Terrain
+617	Misty Terrain
+618	ElectricTerrain
+619	Rototiller
+620	Trick-or-Treat
+621	Forest’s Curse
+622	Flower Shield
+623	Powder
+624	Magnetic Flux
+625	Shore Up
+626	First Impression
+627	Baneful Bunker
+628	Spirit Shackle
+629	Darkest Lariat
+630	Sparkling Aria
+631	Ice Hammer
+632	Floral Healing
+633	High Horsepower
+634	Strength Sap
+635	Solar Blade
+636	Leafage
+637	Spotlight
+638	Toxic Thread
+639	Laser Focus
+640	Gear Up
+641	Throat Chop
+642	Pollen Puff
+643	Anchor Shot
+644	Psychic Terrain
+645	Lunge
+646	Fire Lash
+647	Power Trip
+648	Burn Up
+649	Speed Swap
+650	Smart Strike
+651	Purify
+652	Revelation Dance
+653	Core Enforcer
+654	Trop Kick
+655	Instruct
+656	Beak Blast
+657	Clanging Scales
+658	Dragon Hammer
+659	Brutal Swing
+660	Aurora Veil
+661	Shell Trap
+662	Fleur Cannon
+663	Psychic Fangs
+664	Stomping Tantrum
+665	Shadow Bone
+666	Accelerock
+667	Liquidation
+668	Prismatic Laser
+669	Spectral Thief
+670	Sunsteel Strike
+671	Moongeist Beam
+672	Tearful Look
+673	Zing Zap
+674	Nature’s Madness
+675	Multi-Attack
+676	Mind Blown
+677	Plasma Fists
+678	Photon Geyser
+679	Double Iron Bash
+680	Breakneck Blitz
+681	Breakneck Blitz
+682	All-Out Pummeling
+683	All-Out Pummeling
+684	Supersonic Skystrike
+685	Supersonic Skystrike
+686	Acid Downpour
+687	Acid Downpour
+688	Tectonic Rage
+689	Tectonic Rage
+690	Continental Crush
+691	Continental Crush
+692	Savage Spin-Out
+693	Savage Spin-Out
+694	Never-Ending Nightmare
+695	Never-Ending Nightmare
+696	Corkscrew Crash
+697	Corkscrew Crash
+698	Inferno Overdrive
+699	Inferno Overdrive
+700	Hydro Vortex
+701	Hydro Vortex
+702	Bloom Doom
+703	Bloom Doom
+704	Gigavolt Havoc
+705	Gigavolt Havoc
+706	Shattered Psyche
+707	Shattered Psyche
+708	Subzero Slammer
+709	Subzero Slammer
+710	Devastating Drake
+711	Devastating Drake
+712	Black Hole Eclipse
+713	Black Hole Eclipse
+714	Twinkle Tackle
+715	Twinkle Tackle
+716	Catastropika
+717	Sinister Arrow Raid
+718	Malicious Moonsault
+719	Oceanic Operetta
+720	Guardian of Alola
+721	Soul-Stealing 7-Star Strike
+722	Stoked Sparksurfer
+723	Pulverizing Pancake
+724	Extreme Evoboost
+725	Genesis Supernova
+726	10,000,000 Volt Thunderbolt
+727	Light That Burns the Sky
+728	Searing Sunraze Smash
+729	Menacing Moonraze Maelstrom
+730	Let’s Snuggle Forever
+731	Splintered Stormshards
+732	Clangorous Soulblaze
+733	Dynamax Cannon
+734	Snipe Shot
+735	Jaw Lock
+736	No Retreat
+737	Tar Shot
+738	Magic Powder
+739	Dragon Darts
+740	Octolock
+741	Bolt Beak
+742	Fishious Rend
+743	Clangorous Soul
+744	Body Press
+745	Decorate
+746	Drum Beating
+747	Snap Trap
+748	Pyro Ball
+749	Behemoth Blade
+750	Behemoth Bash
+751	Aura Wheel
+752	Breaking Swipe
+753	Branch Poke
+754	Overdrive
+755	Apple Acid
+756	Grav Apple
+757	Spirit Break
+758	Strange Steam
+759	Life Dew
+760	Obstruct
+761	False Surrender
+762	Meteor Assault
+763	Eternabeam
+764	Steel Beam
+765	Expanding Force
+766	Steel Roller
+767	Scale Shot
+768	Meteor Beam
+769	Shell Side Arm
+770	Misty Explosion
+771	Grassy Glide
+772	Rising Voltage
+773	Terrain Pulse
+774	Skitter Smack
+775	Burning Jealousy
+776	Lash Out
+777	Poltergeist
+778	Coaching
+779	Flip Turn
+780	Triple Axel
+781	Dual Wingbeat
+782	Scorching Sands
+783	Jungle Healing
+784	Wicked Blow
+785	Surging Strikes
+786	Thunder Cage
+787	Dragon Energy
+788	Freezing Glare
+789	Fiery Wrath
+790	Thunderous Kick
+791	Glacial Lance
+792	Astral Barrage
+793	Eerie Spell
+794	Dire Claw
+795	Psyshield Bash
+796	Power Shift
+797	Stone Axe
+798	Springtide Storm
+799	Mystical Power
+800	Raging Fury
+801	Wave Crash
+802	Chloroblast
+803	Mountain Gale
+804	Victory Dance
+805	Headlong Rush
+806	Barb Barrage
+807	Esper Wing
+808	Bitter Malice
+809	Shelter
+810	Triple Arrows
+811	Infernal Parade
+812	Ceaseless Edge
+813	Bleakwind Storm
+814	Wildbolt Storm
+815	Sandsear Storm
+816	Lunar Blessing
+817	Take Heart
+818	Tera Blast
+819	Silk Trap
+820	Axe Kick
+821	Last Respects
+822	Lumina Crash
+823	Order Up
+824	Jet Punch
+825	Spicy Extract
+826	Spin Out
+827	Population Bomb
+828	Ice Spinner
+829	Glaive Rush
+830	Salt Cure
+831	Triple Dive
+832	Mortal Spin
+833	Fillet Away
+834	Kowtow Cleave
+835	Flower Trick
+836	Torch Song
+837	Aqua Step
+838	Raging Bull
+839	Make It Rain
+840	Psyblade
+841	Hydro Steam
+842	Ruination
+843	Collision Course
+844	Electro Drift
+845	Tidy Up
+846	Pounce
+847	Trailblaze
+848	Chilling Water
+849	Hyper Drill
+850	Twin Beam
+851	Rage Fist
+852	Armor Cannon
+853	Bitter Blade
+854	Double Shock
+855	Gigaton Hammer
+856	Comeuppance
+857	Aqua Cutter
+858	Blood Moon
+859	Matcha Gotcha
+860	Syrup Bomb
+861	Ivy Cudgel
+862	Electro Shot
+863	Tera Starstorm
+864	Fickle Beam
+865	Burning Bulwark
+866	Thunderclap
+867	Mighty Cleave
+868	Tachyon Cutter
+869	Hard Press
+870	Alluring Voice
+871	Temper Flare
+872	Supercell Slam
+873	Psychic Noise
+874	Upper Hand
+875	Malignant Chain

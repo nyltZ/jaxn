@@ -161,14 +161,14 @@ class SettingsViewController: UITableViewController
         
         if let version = Bundle.main.object(forInfoDictionaryKey: "DLTAVersion") as? String
         {
-            self.versionLabel.text = NSLocalizedString(String(format: "Delta %@", version), comment: "Delta Version")
+            self.versionLabel.text = NSLocalizedString(String(format: "jaxn %@", version), comment: "jaxn Version")
         }
         else if let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
         {
             #if LITE
             self.versionLabel.text = NSLocalizedString(String(format: "Delta Lite %@", version), comment: "Delta Version")
             #else
-            self.versionLabel.text = NSLocalizedString(String(format: "Delta %@", version), comment: "Delta Version")
+            self.versionLabel.text = NSLocalizedString(String(format: "jaxn %@", version), comment: "jaxn Version")
             #endif
         }
         else
@@ -176,7 +176,7 @@ class SettingsViewController: UITableViewController
             #if LITE
             self.versionLabel.text = NSLocalizedString("Delta Lite", comment: "")
             #else
-            self.versionLabel.text = NSLocalizedString("Delta", comment: "")
+            self.versionLabel.text = NSLocalizedString("jaxn", comment: "")
             #endif
         }
         
@@ -309,7 +309,7 @@ private extension SettingsViewController
             // OSLogStore is not available on iOS 14, so section is only visible if experimental features is visible.
             return !PurchaseManager.shared.supportsExperimentalFeatures
             
-        case .patreon: return !PurchaseManager.shared.supportsExperimentalFeatures
+        case .patreon: return true
             
         case .hapticTouch:
             if #available(iOS 13, *)
@@ -705,8 +705,7 @@ extension SettingsViewController
                 let cell = cell as! BadgedTableViewCell
                 cell.tintColor = .deltaPurple
                 cell.style = .roundedRect
-                cell.badgeLabel.text = NSLocalizedString("Patrons", comment: "")
-                cell.badgeLabel.isHidden = false
+                cell.badgeLabel.isHidden = true
                 
             case .exportLog: break
             }

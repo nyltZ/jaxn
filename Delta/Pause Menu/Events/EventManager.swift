@@ -51,7 +51,7 @@ enum EventError: LocalizedError
         {
         case .unsupportedGame: return String(localized: "This game does not support DLC.")
         case .invalidEvent: return String(localized: "The DLC is invalid.")
-        case .deltaVersionNotSupported: return String(localized: "This DLC requires a newer version of Delta.")
+        case .deltaVersionNotSupported: return String(localized: "This DLC requires a newer version of jaxn.")
         }
     }
 }

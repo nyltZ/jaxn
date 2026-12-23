@@ -15,7 +15,7 @@ extension URL
         switch action
         {
         case .launchGame(let identifier, _):
-            let deepLinkURL = URL(string: "delta://\(action.type.rawValue)/\(identifier)")!
+            let deepLinkURL = URL(string: "jaxn://\(action.type.rawValue)/\(identifier)")!
             self = deepLinkURL
         }
     }

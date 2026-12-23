@@ -27,7 +27,7 @@
 	<array>
 		<dict>
 			<key>name</key>
-			<string>Default</string>
+			<string>jaxn</string>
 			<key>imageName</key>
 			<string>AppIcon</string>
 		</dict>

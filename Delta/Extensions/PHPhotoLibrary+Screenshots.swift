@@ -15,7 +15,7 @@ extension PHPhotoLibrary
     class func requestAuthorizationIfNeeded() async throws
     {
         lazy var accessDeniedError: PHPhotosError = {
-            let errorMessage = NSLocalizedString("Delta does not have permission to write to your Photos library.", comment: "")
+            let errorMessage = NSLocalizedString("jaxn does not have permission to write to your Photos library.", comment: "")
             
             if #available(iOS 15, *)
             {
@@ -56,7 +56,7 @@ extension PHPhotoLibrary
         {
             guard let album = try await self.fetchAlbum(named: "Delta Screenshots", createIfNeeded: true) else {
                 // This should never be called as long as we pass `true` to createIfNeeded:
-                throw PHPhotosError(.internalError, userInfo: [NSLocalizedDescriptionKey: NSLocalizedString("Unable to fetch “Delta Screenshots” album.", comment: "")])
+                throw PHPhotosError(.internalError, userInfo: [NSLocalizedDescriptionKey: NSLocalizedString("Unable to fetch “jaxn Screenshots” album.", comment: "")])
             }
             screenshotsAlbum = album
         }
@@ -133,7 +133,7 @@ private extension PHPhotoLibrary
                     
                     // Fetch album after creating it.
                     guard let album = self._fetchAlbum(named: name) else {
-                        throw PHPhotosError(.internalError, userInfo: [NSLocalizedDescriptionKey: NSLocalizedString("The “Delta Screenshots” album could not be found.", comment: "")])
+                        throw PHPhotosError(.internalError, userInfo: [NSLocalizedDescriptionKey: NSLocalizedString("The “jaxn Screenshots” album could not be found.", comment: "")])
                     }
                     
                     continuation.resume(returning: album)

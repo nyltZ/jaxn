@@ -226,7 +226,7 @@ extension SaveStatesViewController
         if let core = Delta.core(for: self.game.type), core == MelonDS.core, self.incompatibleSaveStatesCount > 0, !UserDefaults.standard.showedIncompatibleDSSaveStatesAlert
         {
             let alertController = UIAlertController(title: NSLocalizedString("Incompatible Save States", comment: ""),
-                                                    message: NSLocalizedString("This version of Delta is not compatible with previous Nintendo DS save states.\n\nYou can find previous save states by pressing “View Incompatible Save States” in the options menu.", comment: ""),
+                                                    message: NSLocalizedString("This version of jaxn is not compatible with previous Nintendo DS save states.\n\nYou can find previous save states by pressing “View Incompatible Save States” in the options menu.", comment: ""),
                                                     preferredStyle: .alert)
             alertController.addAction(.ok)
             self.present(alertController, animated: true)
@@ -282,7 +282,7 @@ private extension SaveStatesViewController
         self.incompatibleLabel.font = self.placeholderView.detailTextLabel.font
         self.incompatibleLabel.textColor = .white
         self.incompatibleLabel.numberOfLines = 0
-        self.incompatibleLabel.text = NSLocalizedString("You have save states that are incompatible with this version of Delta.", comment: "")
+        self.incompatibleLabel.text = NSLocalizedString("You have save states that are incompatible with this version of jaxn.", comment: "")
         self.placeholderView.stackView.addArrangedSubview(self.incompatibleLabel)
         self.placeholderView.stackView.setCustomSpacing(30, after: self.placeholderView.detailTextLabel)
         self.vibrancyView.contentView.addSubview(self.placeholderView)
@@ -642,11 +642,11 @@ private extension SaveStatesViewController
         {
             if self.incompatibleSaveStatesCount == 1
             {
-                self.incompatibleLabel.text = NSLocalizedString("You have 1 save state that is incompatible with this version of Delta.", comment: "")
+                self.incompatibleLabel.text = NSLocalizedString("You have 1 save state that is incompatible with this version of jaxn.", comment: "")
             }
             else
             {
-                self.incompatibleLabel.text = String(format: NSLocalizedString("You have %@ save states that are incompatible with this version of Delta.", comment: ""), NSNumber(value: self.incompatibleSaveStatesCount))
+                self.incompatibleLabel.text = String(format: NSLocalizedString("You have %@ save states that are incompatible with this version of jaxn.", comment: ""), NSNumber(value: self.incompatibleSaveStatesCount))
             }
             
             self.incompatibleLabel.isHidden = false
@@ -1321,7 +1321,7 @@ extension SaveStatesViewController
         switch self.filter
         {
         case .incompatible:
-            let alertController = UIAlertController(title: NSLocalizedString("Incompatible Save State", comment: ""), message: NSLocalizedString("This save state is incompatible with this version of Delta.", comment: ""), preferredStyle: .alert)
+            let alertController = UIAlertController(title: NSLocalizedString("Incompatible Save State", comment: ""), message: NSLocalizedString("This save state is incompatible with this version of jaxn.", comment: ""), preferredStyle: .alert)
             alertController.addAction(UIAlertAction(title: NSLocalizedString("OK", comment: ""), style: .cancel, handler: nil))
             self.present(alertController, animated: true, completion: nil)
             

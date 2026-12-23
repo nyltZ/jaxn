@@ -31,7 +31,7 @@ struct ExperimentalFeatures: FeatureContainer
     var reviewSaveStates
     
     @Feature(name: "Repair Database",
-             description: "Repair invalid relationships in Delta's game database on next app launch.")
+             description: "Repair invalid relationships in jaxn's game database on next app launch.")
     var repairDatabase
     
     @Feature(name: "Skin Debugging",
@@ -70,7 +70,7 @@ struct ExperimentalFeatures: FeatureContainer
     var showWhatsNew
     
     @Feature(name: "Delta Screenshots Album",
-             description: "Save game screenshots to dedicated “Delta Screenshots” album.")
+             description: "Save game screenshots to dedicated “jaxn Screenshots” album.")
     var screenshotsAlbum
     
     @Feature(name: "Epilogue Operator",
@@ -78,7 +78,7 @@ struct ExperimentalFeatures: FeatureContainer
     var operatorDevice
 
     @Feature(name: "Library Export",
-             description: "Allow other apps to fetch your game library via the “delta://gameInfo?scheme=<callerScheme>” URL request. Delta responds by opening “<callerScheme>://delta?games=<payload>”, where the payload is a base64url-encoded JSON array of your games.")
+             description: "Allow other apps to fetch your game library via the “jaxn://gameInfo?scheme=<callerScheme>” URL request. jaxn responds by opening “<callerScheme>://delta?games=<payload>”, where the payload is a base64url-encoded JSON array of your games.")
     var libraryExport
 
     @Feature(name: "Custom Filters",

@@ -1,3 +1,21 @@
+# jaxn
+
+jaxn is a fork of [Delta](https://github.com/rileytestut/Delta) by Riley Testut with TidalHeX Mobile built in, a save editor for Pokémon Ember Crest and Hidden Ocean. It is not affiliated with or supported by Delta or AltStore.
+
+## TidalHeX
+
+Save in-game, pause, then tap **TidalHeX**. Saving your changes restarts the game from the edited save. **Undo Last Edit** in the same place puts the previous save back.
+
+`TidalHeX/PKHeX.Core` is the save code from TidalHeX, a fork of [PKHeX](https://github.com/kwsch/PKHeX) (GPLv3). `TidalHeX/TidalMobile` is the touch interface, laid out like [PKSM](https://github.com/FlagBrew/PKSM). After changing either, run `TidalHeX/build.sh` with the .NET 10 SDK installed.
+
+## Build
+
+Push to GitHub and the **Build jaxn** workflow makes an unsigned `jaxn.ipa` you can install with AltStore or SideStore. To build in Xcode, follow Delta's steps below.
+
+jaxn is licensed under the AGPLv3, same as Delta. Changed from Delta in December 2026.
+
+---
+
 # Delta
 
 > Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices. 
