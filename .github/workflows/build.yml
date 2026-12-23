@@ -5,24 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  group: build-${{ github.ref }}
-  cancel-in-progress: true
 jobs:
   ipa:
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - runner: xcode-27
-            xcode: Xcode_27.2
-          - runner: macos-26-intel
-            xcode: Xcode_26.6
-          - runner: macos-26
-            xcode: Xcode_26.6
-    runs-on: ${{ matrix.runner }}
-    env:
-      DEVELOPER_DIR: /Applications/${{ matrix.xcode }}.app/Contents/Developer
+    runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,10 +25,10 @@ jobs:
           zip -qry jaxn.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
-          name: jaxn-${{ matrix.runner }}
+          name: jaxn
           path: jaxn.ipa
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log-${{ matrix.runner }}
+          name: build-log
           path: build.log
