@@ -128,7 +128,7 @@
                                             <nil key="highlightedColor"/>
                                         </label>
                                     </subviews>
-                                    <color key="backgroundColor" red="0.89810681339999998" green="0.87443292139999995" blue="0.93334150309999997" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                    <color key="backgroundColor" red="0.95" green="0.96" blue="0.97" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                     <constraints>
                                         <constraint firstItem="qQ4-yF-ZqB" firstAttribute="top" secondItem="5as-VI-ZuV" secondAttribute="top" id="8ju-hY-Ode"/>
                                         <constraint firstAttribute="bottom" secondItem="qQ4-yF-ZqB" secondAttribute="bottom" id="A0K-kb-hbH"/>

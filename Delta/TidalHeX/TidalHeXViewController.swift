@@ -41,7 +41,7 @@ final class TidalHeXViewController: UIViewController
         
         self.webView = WKWebView(frame: .zero, configuration: configuration)
         self.webView.isOpaque = false
-        self.webView.backgroundColor = UIColor(red: 16 / 255, green: 32 / 255, blue: 63 / 255, alpha: 1)
+        self.webView.backgroundColor = .deltaDarkGray
         self.webView.scrollView.isScrollEnabled = false
         self.webView.scrollView.contentInsetAdjustmentBehavior = .never
         self.view = self.webView

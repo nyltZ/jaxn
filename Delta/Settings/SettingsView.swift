@@ -83,7 +83,7 @@ private struct ControlsSection: View
             NavigationLink {
                 ControllerSettingsView()
             } label: {
-                SettingsRow(label: Text("Controllers"), systemImage: "gamecontroller", color: .purple) {
+                SettingsRow(label: Text("Controllers"), systemImage: "gamecontroller", color: Color(.deltaPurple)) {
                     if !gameControllerManager.connectedControllers.isEmpty
                     {
                         Text("\(gameControllerManager.connectedControllers.count) Connected")
@@ -276,7 +276,7 @@ private struct ServicesSection: View
                 SyncingServicesViewController.ViewRepresentable()
                     .ignoresSafeArea()
             } label: {
-                SettingsRow(label: Text("jaxn Sync"), systemImage: "arrow.triangle.2.circlepath", color: .indigo) {
+                SettingsRow(label: Text("jaxn Sync"), systemImage: "arrow.triangle.2.circlepath", color: Color(.deltaPurple)) {
                     if let name = syncingServiceName {
                         Text(name).foregroundStyle(.secondary)
                     }
@@ -289,7 +289,7 @@ private struct ServicesSection: View
                     SyncStatusViewController.ViewRepresentable()
                         .ignoresSafeArea()
                 } label: {
-                    SettingsRow(label: Text("Sync Status"), systemImage: "checkmark.icloud", color: .indigo) {
+                    SettingsRow(label: Text("Sync Status"), systemImage: "checkmark.icloud", color: Color(.deltaPurple)) {
                         if syncConflictsCount > 0
                         {
                             SettingsBadge(text: "\(syncConflictsCount) conflicts", color: .red)
@@ -305,7 +305,7 @@ private struct ServicesSection: View
             NavigationLink {
                 AchievementAccount()
             } label: {
-                SettingsRow(label: Text("RetroAchievements"), systemImage: "medal", color: .indigo) {
+                SettingsRow(label: Text("RetroAchievements"), systemImage: "medal", color: Color(.deltaPurple)) {
                     if let username = retroAchievementsUsername {
                         Text(username).foregroundStyle(.secondary)
                     }

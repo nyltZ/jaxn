@@ -6,12 +6,33 @@ on:
 permissions:
   contents: read
 jobs:
+  skins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          git submodule update --init --depth 1 Cores/{SNES,GBA,GBC,NES,N64,MelonDS,GPGX}DeltaCore
+          git -C Cores/NESDeltaCore lfs pull
+          git -C Cores/MelonDSDeltaCore lfs pull
+          pip install --break-system-packages pikepdf pillow numpy
+          find Cores -name Standard.deltaskin -print0 | xargs -0 python3 Scripts/panthers.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skins
+          path: Cores/*/**/Standard.deltaskin
+          if-no-files-found: error
   ipa:
+    needs: skins
     runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
         with:
           submodules: recursive
+      - uses: actions/download-artifact@v4
+        with:
+          name: skins
+          path: Cores
       - name: Build
         run: |
           set -o pipefail
