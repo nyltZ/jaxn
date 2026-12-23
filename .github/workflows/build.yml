@@ -16,6 +16,8 @@ jobs:
         include:
           - runner: xcode-27
             xcode: Xcode_27.2
+          - runner: macos-26-intel
+            xcode: Xcode_26.6
           - runner: macos-26
             xcode: Xcode_26.6
     runs-on: ${{ matrix.runner }}
@@ -38,10 +40,10 @@ jobs:
           zip -qry jaxn.ipa Payload
       - uses: actions/upload-artifact@v4
         with:
-          name: jaxn-${{ matrix.xcode }}
+          name: jaxn-${{ matrix.runner }}
           path: jaxn.ipa
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log-${{ matrix.xcode }}
+          name: build-log-${{ matrix.runner }}
           path: build.log
