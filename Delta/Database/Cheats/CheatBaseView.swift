@@ -89,7 +89,7 @@ struct CheatBaseView: View
     @StateObject
     private var viewModel = ViewModel()
     
-    @State
+    @SwiftUI.State
     private var activationHintCheat: CheatMetadata?
     
     var body: some View {

@@ -116,6 +116,7 @@ private struct EmulationSection: View
             NavigationLink {
                 AudioSettingsView()
             } label: {
+#if compiler(>=6.4)
                 if #available(iOS 27, *)
                 {
                     DynamicAudioRow()
@@ -124,6 +125,9 @@ private struct EmulationSection: View
                 {
                     SettingsRow(label: Text("Audio"), systemImage: "speaker.wave.2", color: .green)
                 }
+#else
+                SettingsRow(label: Text("Audio"), systemImage: "speaker.wave.2", color: .green)
+#endif
             }
 
             NavigationLink {
@@ -141,6 +145,7 @@ private struct EmulationSection: View
     }
 }
 
+#if compiler(>=6.4)
 // Separate view because stored properties can't be gated on availability.
 @available(iOS 27, *)
 private struct DynamicAudioRow: View
@@ -154,6 +159,7 @@ private struct DynamicAudioRow: View
             .onDisappear { audioObserver.stopMonitoring() }
     }
 }
+#endif
 
 // MARK: - Online Multiplayer
 

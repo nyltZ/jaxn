@@ -32,7 +32,7 @@ struct CheatIconPickerView: View
 {
     var selectionHandler: ((String?) -> Void)?
 
-    @State
+    @SwiftUI.State
     private var selectedSymbolName: String?
 
     private let symbols: [Symbol] = {

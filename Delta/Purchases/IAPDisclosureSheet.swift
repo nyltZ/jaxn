@@ -41,7 +41,7 @@ struct IAPDisclosureSheet: View
     
     var cancelHandler: (() -> Void)?
     
-    @State
+    @SwiftUI.State
     private var showNextTime: Bool = true
     
     @Environment(\.openURL)

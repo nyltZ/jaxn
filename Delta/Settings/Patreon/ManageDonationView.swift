@@ -11,25 +11,25 @@ import StoreKit
 
 struct ManageDonationView: View
 {
-    @State
+    @SwiftUI.State
     private var service: PurchaseManager.Service = .iap
     
-    @State
+    @SwiftUI.State
     private var activeDonation: PurchaseManager.Donation?
     
     @Environment(\.openURL)
     private var openURL
     
-    @State
+    @SwiftUI.State
     private var isManagingIAPSubscription: Bool = false
     
-    @State
+    @SwiftUI.State
     private var isShowingErrorAlert: Bool = false
     
-    @State
+    @SwiftUI.State
     private var patreonError: Error? = nil
     
-    @State
+    @SwiftUI.State
     private var isShowingSigningOutAlert: Bool = false
     
     var body: some View {
@@ -90,7 +90,7 @@ struct ManageDonationView: View
                 Button("Unlink Account", action: signOut)
             }
         }
-        .alert("Unable to Unlink Patreon Account", item: $patreonError, actions: { error in
+        .alert("Unable to Unlink Patreon Account", isPresented: Binding(get: { patreonError != nil }, set: { if !$0 { patreonError = nil } }), presenting: patreonError, actions: { error in
             Button("OK") {}
         }, message: { error in
             Text(error.localizedDescription)

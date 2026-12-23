@@ -241,14 +241,20 @@ struct DownloadableSkinsView: View
     var system: System
     var traits: DeltaCore.ControllerSkin.Traits
     
-    @State
+    @SwiftUI.State
     private var viewModel = ViewModel()
     
-    @State
+    @SwiftUI.State
     private var skinToDownload: Skin?
     
     @Environment(\.dismiss)
     private var dismiss
+    
+    init(system: System, traits: DeltaCore.ControllerSkin.Traits)
+    {
+        self.system = system
+        self.traits = traits
+    }
     
     var body: some View {
         NavigationStack {
@@ -287,7 +293,7 @@ struct DownloadableSkinsView: View
             } message: { error in
                 Text(error.localizedDescription)
             }
-            .alert("Download “\(skinToDownload?.name ?? "")”?", item: $skinToDownload) { skin in
+            .alert("Download “\(skinToDownload?.name ?? "")”?", isPresented: Binding(get: { skinToDownload != nil }, set: { if !$0 { skinToDownload = nil } }), presenting: skinToDownload) { skin in
                 Button("Download") {
                     Task {
                         // Return to skin picker, which now lists the new skin.

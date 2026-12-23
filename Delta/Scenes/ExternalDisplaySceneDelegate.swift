@@ -54,11 +54,13 @@ class ExternalDisplaySceneDelegate: UIResponder, UIWindowSceneDelegate
         guard let externalDisplayScene = scene as? ExternalDisplayScene else { return }
         self.scene = externalDisplayScene
         
+#if compiler(>=6.4)
         if #available(iOS 27.0, *)
         {
             // GameViewController passes its identifier when registering its scene accessory.
             externalDisplayScene.accessoryIdentifier = connectionOptions.sceneAccessoryUserInfo as? String
         }
+#endif
         
         // If we don't attach a window, iOS won't show the scene.
         if Settings.supportsExternalDisplays

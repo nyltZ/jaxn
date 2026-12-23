@@ -39,19 +39,19 @@ private extension AchievementAccount
 
 struct AchievementAccount: View
 {
-    @State
+    @SwiftUI.State
     private var accountModel = AccountModel()
     
-    @State
+    @SwiftUI.State
     private var isSigningOut: Bool = false
     
-    @State
+    @SwiftUI.State
     private var isShowingAuthError: Bool = false
     
-    @State
+    @SwiftUI.State
     private var authError: Error?
 
-    @State
+    @SwiftUI.State
     private var isSigningIn: Bool = false
 
     private var hasEnteredCredentials: Bool {

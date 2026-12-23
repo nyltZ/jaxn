@@ -69,10 +69,10 @@ struct SupportDeltaView: View
 {
     var showsCloseButton: Bool = false
     
-    @State
+    @SwiftUI.State
     private var isAdult: Bool = false // Default to false so we only show Patreon button if we 100% know we can
     
-    @State
+    @SwiftUI.State
     private var viewModel: ViewModel = ViewModel()
     
     @Environment(\.verticalSizeClass)

@@ -123,7 +123,7 @@ struct AchievementToast<Content: View, S: InsettableShape>: View
 
     private let content: Content
     
-    @State
+    @SwiftUI.State
     private var isVisible: Bool = false
     
     init(glassShape: S, @ViewBuilder content: () -> Content)

@@ -77,15 +77,7 @@ extension CommissionManager
         case .appStore, .testFlight, .other, .web:
             // Installed via App Store/TestFlight (or App Review for `other`), so request token via ExternalPurchaseCustomLink.
             
-            if #available(iOS 27.2, *)
-            {
-                guard let token = try await ExternalPurchaseCustomLink.token(for: .withinApp) else {
-                    Logger.main.error("Unknown error generating .withinApp commission token, returning nil.")
-                    return nil
-                }
-                encodedToken = token.value
-            }
-            else if #available(iOS 18.1, *)
+            if #available(iOS 18.1, *)
             {
                 guard let token = try await ExternalPurchaseCustomLink.token(for: "IN_APP") else {
                     Logger.main.error("Unknown error generating IN_APP commission token, returning nil.")

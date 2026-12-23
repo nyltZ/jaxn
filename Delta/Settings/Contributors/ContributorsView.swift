@@ -62,7 +62,7 @@ struct ContributorsView: View
     @StateObject
     private var viewModel: ViewModel
     
-    @State
+    @SwiftUI.State
     private var showErrorAlert: Bool = false
     
     @Environment(\.openURL)

@@ -75,7 +75,7 @@ private struct OptionRow<Option: AnyOption, DetailView: View>: View where Detail
     
     let option: Option
     
-    @State
+    @SwiftUI.State
     private var displayInline: Bool = false
     
     init?(option: Option)

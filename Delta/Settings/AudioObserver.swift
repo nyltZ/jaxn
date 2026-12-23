@@ -1,3 +1,4 @@
+#if compiler(>=6.4)
 //
 //  AudioObserver.swift
 //  Delta
@@ -103,3 +104,4 @@ extension AudioObserver
         self.volumeObservation = nil
     }
 }
+#endif

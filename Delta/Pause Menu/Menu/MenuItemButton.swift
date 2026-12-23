@@ -18,7 +18,7 @@ extension MenuItemButton
 @available(iOS 26, *)
 struct MenuItemButton: View
 {
-    @State
+    @SwiftUI.State
     var item: MenuItem
     
     var disabledHandler: (MenuItem) -> Void = { _ in }

@@ -240,6 +240,7 @@ class GameViewController: DeltaCore.GameViewController
     private var coverView: CoverView?
     private var isShowingCover = false
     
+#if compiler(>=6.4)
     @available(iOS 27.1, *)
     private var previousHingeStatus: UIHinge.Status? {
         get {
@@ -251,6 +252,7 @@ class GameViewController: DeltaCore.GameViewController
         }
     }
     private var _previousHingeStatus: Int?
+#endif
     
     // Sustain Buttons
     private var isSelectingSustainedButtons = false
@@ -271,12 +273,14 @@ class GameViewController: DeltaCore.GameViewController
     private var isPreparingAchievements = false
     private var hasGameAchievements: Bool? // nil until RetroAchievements finishes loading the game
     
+#if compiler(>=6.4)
     @available(iOS 27.0, *)
     private var displayRegistration: UISceneAccessoryRegistration? {
         get { _displayRegistration as? UISceneAccessoryRegistration }
         set { _displayRegistration = newValue }
     }
     private var _displayRegistration: AnyObject?
+#endif
     
     // iOS 27+: Passed to our scene accessory, so we can recognize the external display scene the system presents for this window.
     private let externalDisplayIdentifier = UUID().uuidString
@@ -522,6 +526,7 @@ extension GameViewController
         self.handoffPlaceholderView.activityIndicatorView.color = .white
         self.view.insertSubview(self.handoffPlaceholderView, aboveSubview: self.gameView)
         
+#if compiler(>=6.4)
         if #available(iOS 27.1, *)
         {
             // Cover
@@ -531,6 +536,7 @@ extension GameViewController
             }
             self.view.addInteraction(hingeInteraction)
         }
+#endif
         
         // Full Screen button
         var fullScreenButtonConfiguration: UIButton.Configuration
@@ -610,6 +616,7 @@ extension GameViewController
         self.updateControllers()
         
         // Register the accessory so the system can present this content on an external display.
+#if compiler(>=6.4)
         if #available(iOS 27.0, *)
         {
             let configuration = UISceneConfiguration()
@@ -620,6 +627,7 @@ extension GameViewController
             self.displayRegistration = self.registerSceneAccessory(accessory)
             self.displayRegistration?.isEnabled = Settings.supportsExternalDisplays
         }
+#endif
     }
     
     override func viewDidAppear(_ animated: Bool)
@@ -639,6 +647,7 @@ extension GameViewController
             self.connectExternalDisplay(for: scene)
         }
         
+#if compiler(>=6.4)
         if #available(iOS 27.1, *), self.previousHingeStatus == nil
         {
             if self.view.traitCollection.horizontalSizeClass == .compact
@@ -652,6 +661,7 @@ extension GameViewController
                 self.previousHingeStatus = .partiallyOpen
             }
         }
+#endif
     }
     
     override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator)
@@ -1939,6 +1949,7 @@ private extension GameViewController
         self.parent?.setNeedsUpdateOfSupportedInterfaceOrientations() // LaunchViewController
     }
     
+#if compiler(>=6.4)
     /// UIHingeInteraction
     func hingeDidUpdate(_ update: UIHingeInteraction.Update)
     {
@@ -1957,6 +1968,7 @@ private extension GameViewController
             self.hingeDidOpen()
         }
     }
+#endif
 }
 
 extension GameViewController: CoverViewDelegate
@@ -3000,11 +3012,13 @@ private extension GameViewController
             
         case .pauseWhileInactive: self.automaticallyPausesWhileInactive = Settings.pauseWhileInactive
         case .supportsExternalDisplays:
+#if compiler(>=6.4)
             if #available(iOS 27.0, *)
             {
                 // Update before checking for a connected scene, so the system knows whether to present the accessory when a display connects.
                 self.displayRegistration?.isEnabled = Settings.supportsExternalDisplays
             }
+#endif
             
             // May return nil if Settings.supportsExternalDisplays is false
             // guard let externalDisplayScene = UIApplication.shared.externalDisplayScene else { break }

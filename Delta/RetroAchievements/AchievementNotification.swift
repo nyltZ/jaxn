@@ -13,7 +13,7 @@ struct AchievementNotification: View
 {
     let achievement: Achievement
 
-    @State
+    @SwiftUI.State
     private var isExpanded = false
     
     @Environment(AchievementToastView.self)

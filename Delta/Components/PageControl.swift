@@ -57,10 +57,10 @@ struct PageControl: View
     @Namespace
     private var animation
     
-    @State
+    @SwiftUI.State
     private var model: PageModel
 
-    @State
+    @SwiftUI.State
     private var scrubbingPage: Int?
 
     var body: some View {

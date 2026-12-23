@@ -18,17 +18,23 @@ struct EventDetailView: View
     @Environment(\.dismiss)
     private var dismiss
     
-    @State
+    @SwiftUI.State
     private var isDownloadingEvent: Bool = false
     
-    @State
+    @SwiftUI.State
     private var downloadError: Error?
     
-    @State
+    @SwiftUI.State
     private var isShowingErrorAlert: Bool = false
     
-    @State
+    @SwiftUI.State
     private var isShowingConfirmationAlert: Bool = false
+    
+    init(event: Event, eventHandler: ((Event) -> Void)? = nil)
+    {
+        self.event = event
+        self.eventHandler = eventHandler
+    }
 
     var body: some View {
         List {

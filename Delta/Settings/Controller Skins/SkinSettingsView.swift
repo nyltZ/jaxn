@@ -11,7 +11,7 @@ import DeltaCore
 
 struct SkinSettingsView: View
 {
-    // @State instead of @AppStorage so the slider drags continuously.
+    // @SwiftUI.State instead of @AppStorage so the slider drags continuously.
     @SwiftUI.State
     private var opacity: Double = Double(Settings.translucentControllerSkinOpacity)
 
